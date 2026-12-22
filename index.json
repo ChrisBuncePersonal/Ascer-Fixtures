@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "a36e1341a1abe0bc",
-  "generatedAt": "2026-12-03T07:56:22.378445+00:00",
+  "revision": "12eac71364e481a1",
+  "generatedAt": "2026-12-22T22:57:00.159504+00:00",
   "fixtures": [
     {
       "id": "abstract-twister-4-31ba088b",
@@ -7250,7 +7250,7 @@
       "manufacturer": "American DJ",
       "model": "Ultra Bar 12",
       "aliases": [],
-      "revision": "e0aa53d1c98c",
+      "revision": "5fe32b4df9c4",
       "authority": "Unknown",
       "geometry": "None",
       "modes": [
@@ -7346,9 +7346,9 @@
           ]
         }
       ],
-      "package": "packages/american-dj-ultra-bar-12-1bb215b8-e0aa53d1c98c.ascerfixture",
-      "sha256": "7394fd3aa6c3f50ae9321dc29463201d4ec290a47377e1103077981c0ae367d5",
-      "bytes": 4170,
+      "package": "packages/american-dj-ultra-bar-12-1bb215b8-5fe32b4df9c4.ascerfixture",
+      "sha256": "b70ddcb209a3946d76a9e9d3da8244b1dbc881089451fb327a7c8685976a6e60",
+      "bytes": 4181,
       "sourceName": "QLC\u002B community fixture definitions",
       "sourceUri": "https://github.com/mcallegari/qlcplus",
       "license": "Apache-2.0",
