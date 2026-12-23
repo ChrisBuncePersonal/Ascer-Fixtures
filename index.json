@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "12eac71364e481a1",
-  "generatedAt": "2026-12-22T22:57:00.159504+00:00",
+  "revision": "80b078935f97c73d",
+  "generatedAt": "2026-12-23T11:19:17.182778+00:00",
   "fixtures": [
     {
       "id": "abstract-twister-4-31ba088b",
@@ -26476,6 +26476,132 @@
       ]
     },
     {
+      "id": "china-4w-rgb-laser-66431698",
+      "manufacturer": "China",
+      "model": "4W RGB Laser",
+      "aliases": [
+        "Generic 4W RGB Laser"
+      ],
+      "revision": "db6cc54483a1",
+      "authority": "Custom",
+      "geometry": "None",
+      "modes": [
+        {
+          "name": "13 channel",
+          "footprint": 13,
+          "attributes": [
+            "Intensity",
+            "Pan",
+            "Tilt",
+            "Shutter",
+            "Prism",
+            "Zoom",
+            "Speed",
+            "Laser"
+          ]
+        }
+      ],
+      "package": "packages/china-4w-rgb-laser-66431698-db6cc54483a1.ascerfixture",
+      "sha256": "0cc7372818f0fd540a09f196d4ab1532ed7a427f06807b724d6b62d10074620c",
+      "bytes": 1832,
+      "sourceName": "User-supplied QLC\u002B fixture profile",
+      "sourceUri": "https://github.com/ChrisBuncePersonal/Ascer-Fixtures",
+      "license": "Custom fixture definition",
+      "searchTerms": [
+        "Laser"
+      ]
+    },
+    {
+      "id": "china-football-head-with-laser-a7c8053b",
+      "manufacturer": "China",
+      "model": "Football Head With Laser",
+      "aliases": [
+        "Football light",
+        "Generic Football Head With Laser"
+      ],
+      "revision": "38b1e6ef43e6",
+      "authority": "Custom",
+      "geometry": "None",
+      "modes": [
+        {
+          "name": "18 channels",
+          "footprint": 18,
+          "attributes": [
+            "Intensity",
+            "ColorMix",
+            "Pan",
+            "Tilt",
+            "Shutter",
+            "Strobe",
+            "Rotation",
+            "Speed",
+            "Macro"
+          ]
+        }
+      ],
+      "package": "packages/china-football-head-with-laser-a7c8053b-38b1e6ef43e6.ascerfixture",
+      "sha256": "4c69f4eecd2e77af182642b58417816c9ef237a37147d413d73975f78a0e1d1a",
+      "bytes": 1570,
+      "sourceName": "User-supplied QLC\u002B fixture profile",
+      "sourceUri": "https://github.com/ChrisBuncePersonal/Ascer-Fixtures",
+      "license": "Custom fixture definition",
+      "searchTerms": [
+        "Moving Head"
+      ]
+    },
+    {
+      "id": "china-rgb-moving-head-7d9443a0",
+      "manufacturer": "China",
+      "model": "RGB Moving head",
+      "aliases": [
+        "Generic RGB Moving Head"
+      ],
+      "revision": "7079305cacf5",
+      "authority": "Custom",
+      "geometry": "None",
+      "modes": [
+        {
+          "name": "10 channel",
+          "footprint": 10,
+          "attributes": [
+            "Intensity",
+            "ColorWheel",
+            "Pan",
+            "Tilt",
+            "Shutter",
+            "Strobe",
+            "Gobo",
+            "Speed",
+            "Macro"
+          ]
+        },
+        {
+          "name": "12 Channel",
+          "footprint": 12,
+          "attributes": [
+            "Intensity",
+            "ColorWheel",
+            "Pan",
+            "Tilt",
+            "Shutter",
+            "Strobe",
+            "Gobo",
+            "Speed",
+            "Macro"
+          ]
+        }
+      ],
+      "package": "packages/china-rgb-moving-head-7d9443a0-7079305cacf5.ascerfixture",
+      "sha256": "3ee3d4a4f3f4465ad256304a66f382dc1af9a3aea21097828a4cdfb2af8fed22",
+      "bytes": 1657,
+      "sourceName": "User-supplied QLC\u002B fixture profile",
+      "sourceUri": "https://github.com/ChrisBuncePersonal/Ascer-Fixtures",
+      "license": "Custom fixture definition",
+      "searchTerms": [
+        "Moving Head"
+      ]
+    },
+    {
       "id": "clay-paky-a-leda-b-eye-k10-83874e02",
       "manufacturer": "Clay Paky",
       "model": "A.leda B-EYE K10",
@@ -32746,6 +32872,56 @@
       "license": "Apache-2.0",
       "searchTerms": [
         "Color Changer"
+      ]
+    },
+    {
+      "id": "eliminator-lighting-stinger-spot-30-8799cb05",
+      "manufacturer": "Eliminator Lighting",
+      "model": "Stinger Spot 30",
+      "aliases": [
+        "Eliminator Stinger Spot 30",
+        "ADJ Stinger Spot 30",
+        "American DJ Stinger Spot 30",
+        "Stinger Spot 30W"
+      ],
+      "revision": "0a53a73a15b2",
+      "authority": "AscerReviewed",
+      "geometry": "None",
+      "modes": [
+        {
+          "name": "12 Channel",
+          "footprint": 12,
+          "attributes": [
+            "Intensity",
+            "ColorWheel",
+            "Pan",
+            "Tilt",
+            "Shutter",
+            "Strobe",
+            "Gobo",
+            "Speed",
+            "Macro"
+          ]
+        },
+        {
+          "name": "4 Channel",
+          "footprint": 4,
+          "attributes": [
+            "Pan",
+            "Tilt",
+            "Gobo",
+            "Macro"
+          ]
+        }
+      ],
+      "package": "packages/eliminator-lighting-stinger-spot-30-8799cb05-0a53a73a15b2.ascerfixture",
+      "sha256": "7e39b4e99d81f2f75c81ff022abd8a59514859ab4d2956331a8401a90ed823e9",
+      "bytes": 2357,
+      "sourceName": "Eliminator Lighting DMX traits",
+      "sourceUri": "https://www.adj.eu/mwdownloads/download/link/id/1553",
+      "license": "Fixture traits transcribed from manufacturer documentation",
+      "searchTerms": [
+        "Moving Head"
       ]
     },
     {
